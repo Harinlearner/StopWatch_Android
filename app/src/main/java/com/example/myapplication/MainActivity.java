@@ -88,8 +88,6 @@ public class MainActivity extends AppCompatActivity {
                     {
                         s3="0"+s3;
                     }
-
-
                     if(check) {
                         cancel();
                         check=false;

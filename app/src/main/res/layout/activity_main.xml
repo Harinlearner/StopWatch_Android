@@ -60,7 +60,6 @@
         android:id="@+id/textView2"
         android:layout_width="208dp"
         android:layout_height="50dp"
-        android:autoText="false"
         android:text="00 : 00 : 00"
         android:textSize="40sp"
         app:layout_constraintBottom_toTopOf="@+id/hold_count"
